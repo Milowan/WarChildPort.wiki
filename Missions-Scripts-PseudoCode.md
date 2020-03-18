@@ -1,1 +1,1 @@
-# PsuedoCode for all Missions Scripts
+# PseudoCode for all Missions Scripts
