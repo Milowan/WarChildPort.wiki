@@ -1,0 +1,1 @@
+# PseudoCode for all Character Scripts
