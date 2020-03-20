@@ -153,18 +153,15 @@ Execute gameObject's SetActive function with parameter: true.
 ## _void_ CloseNavigation
 Execute gameObject's SetActive function with parameter: false.
 
-      , blah blah blah,
-
-
 ## _void_ SetMissionButtons
 For each ButtonTransform in missionButtonContainer,
 
    Set local **Text** Button to the text component of the ButtonTransform's Child[0].
 
-   Loop through the MissionData's Missions,
+   Loop through the MissionData's Missions
 
-      If local **Text** equals the name of Mission,
+     If local **Text** equals the name of Mission
          
-         Set ButtonTransform's targetLevel to MissionData's Mission[i].
+        Set ButtonTransform's targetLevel to MissionData's Mission[i].
 
-         Break the loop.
+        Break the loop.
