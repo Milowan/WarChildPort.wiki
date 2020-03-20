@@ -1,3 +1,50 @@
+# Mission
+
+**bool** unlocked
+
+**bool** completed
+
+**Mission** next
+
+**Mission** prev
+
+**string** name
+
+## Mission(**string**, **bool** = false, **Mission** = null)
+
+Set name to **string**.
+
+Set unlocked to **bool**.
+
+Set completed to false.
+
+Set prev to **Mission**
+
+If prev is not null,
+
+   Execute prev's SetNext function with parameter: this.
+
+   If prev is completed,
+
+      Execute the Unlock function.
+
+
+## _void_ SetNext(**Mission**)
+Set next to nMission.
+
+## _void_ Complete
+Set completed to true.
+
+If next is not null,
+
+   Execute next's Unlock function.
+
+## _void_ Unlock
+Set unlocked to true.
+
+## _string_ GetName
+Return name.
+
 # MissionData
 
 **static List<Mission>** missions
