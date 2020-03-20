@@ -109,6 +109,7 @@ If UnPause is not null,
 **static UIEvent** OpenExtraction
 
 **static UIEvent** CloseExtraction
+
 ## _void_ OpenNav
 If OpenNavigation is not null,
 
