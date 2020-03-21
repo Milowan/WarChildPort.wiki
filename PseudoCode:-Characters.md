@@ -1,4 +1,5 @@
 # PseudoCode for all Character Scripts
+
 #Character : public AActor
 
  CharacterStats* stats
@@ -36,6 +37,8 @@ connect to the pause and unpause events
  ##virtual Die()
  override for independent deaths
 
+
+
 #DefensePoint : public Character
 
  ##DefensePoint()
@@ -43,6 +46,8 @@ connect to the pause and unpause events
 
  ##override Die()
  fail mission
+
+
 
 #Player : public Character
 
@@ -55,9 +60,13 @@ connect to the pause and unpause events
  ##Die()
  trigger game over
 
+
+
 #PlayerInventory
 
  static Weapon* equippedWeapon
+
+
 
 #Enemy : public Character
 
@@ -114,25 +123,35 @@ static int liveEnemies
  ##GameOver()
  Disable
 
+
+
 #BasicRifleman : Enemy
 
  ##override SetStats()
  stats = new BasicRiflemanStats();
+
+
 
 #AdvancedRifleman : Enemy
 
  ##override SetStats()
  stats = new AdvancedRiflemanStats();
 
+
+
 #MachinePistoler : Enemy
 
  ##override SetStats()
  stats = new MachinePistolerStats();
 
+
+
 #AIController
 
  ##Update
  call function for character's current behaviour
+
+
 
 #Scanner
 
