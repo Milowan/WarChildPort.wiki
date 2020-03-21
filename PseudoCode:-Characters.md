@@ -1,173 +1,173 @@
 # PseudoCode for all Character Scripts
 
-#Character : public AActor
+# Character : public AActor
 
  CharacterStats* stats
  Weapon* equippedWeapon
  position of weapon
 
- ##OnStart()
+ ## OnStart()
 connect to the pause and unpause events
 
- ##Pause()
+ ## Pause()
  stop updating unit
 
- ##UnPause()
+ ## UnPause()
  start updating unit if active
 
- ##UpdateWeapon()
+ ## UpdateWeapon()
  keep the weapon pointing forward relative to the character
 
- ##GetStats()
+ ## GetStats()
  get a reference to the character stats
 
- ##GetWeapon()
+ ## GetWeapon()
  get a reference to the equipped weapon
 
- ##PullTrigger()
+ ## PullTrigger()
  call the equipped weapon's trigger function
 
- ##TakeDamage(float damage)
+ ## TakeDamage(float damage)
  reduce character's health and check to see if is below zero
  if so; die
 
- ##GetHealthFraction()
+ ## GetHealthFraction()
  return current HP / max HP
 
- ##virtual Die()
+ ## virtual Die()
  override for independent deaths
 
 
 
-#DefensePoint : public Character
+# DefensePoint : public Character
 
- ##DefensePoint()
+ ## DefensePoint()
  initialize stats and set health to max
 
- ##override Die()
+ ## override Die()
  fail mission
 
 
 
-#Player : public Character
+# Player : public Character
 
- ##OnAwake()
+ ## OnAwake()
  activate game object
  instantiate the player's selected weapon
  instantiate stats
  initialize health
 
- ##Die()
+ ## Die()
  trigger game over
 
 
 
-#PlayerInventory
+# PlayerInventory
 
  static Weapon* equippedWeapon
 
 
 
-#Enemy : public Character
+# Enemy : public Character
 
  Vector3D destination
  float wanderRangeMin
  float wanderRangeMax
  bool alert
  bool isLast
-static int liveEnemies
+ static int liveEnemies
 
- ##OnAwake()
+ ## OnAwake()
  initialize attributes
  call SetStats()
  
- ##virtual SetStats()
+ ## virtual SetStats()
  override with specific stat variants
 
- ##FixedUpdate()
+ ## FixedUpdate()
  Check in front of character
  if character is alert check alignment to fire
  UpdateWeapon()
 
- ##CheckFire()
+ ## CheckFire()
  check if target is in the line of fire
  if so; pull the trigger
 
- ##Wander()
+ ## Wander()
  if active set destination to random point in range
 
- ##Chase()
+ ## Chase()
  if active set destination to target's destination
 
- ##Spawn()
+ ## Spawn()
  activate self and weapon
  set health to max
  ++liveEnemies
 
- ##Initialize(Transform tf)
+ ## Initialize(Transform tf)
  set position and rotation to match tf
  set destination to somewhere random within reach
 
- ##CheckTarget()
+ ## CheckTarget()
  check if target is seen
  if so; commence chasing behaviour
 
- ##SetTarget(Character target)
+ ## SetTarget(Character target)
  set scanner's target
  if target is not null start chasing it
 
- ##Die()
+ ## Die()
  --liveEnemies
  disable object and weapon
 
- ##GameOver()
+ ## GameOver()
  Disable
 
 
 
-#BasicRifleman : Enemy
+# BasicRifleman : Enemy
 
- ##override SetStats()
+ ## override SetStats()
  stats = new BasicRiflemanStats();
 
 
 
-#AdvancedRifleman : Enemy
+# AdvancedRifleman : Enemy
 
- ##override SetStats()
+ ## override SetStats()
  stats = new AdvancedRiflemanStats();
 
 
 
-#MachinePistoler : Enemy
+# MachinePistoler : Enemy
 
- ##override SetStats()
+ ## override SetStats()
  stats = new MachinePistolerStats();
 
 
 
-#AIController
+# AIController
 
- ##Update
+ ## Update
  call function for character's current behaviour
 
 
 
-#Scanner
+# Scanner
 
  float FoV
  float sightRange
  Character* target
 
- ##Initialize()
+ ## Initialize()
  assign FoV and sightRange
 
- ##Update()
+ ## Update()
  Raycast ahead to see if target can be found
 
- ##GetTarget()
+ ## GetTarget()
  return target character
 
- ##SetTarget(Character* target)
+ ## SetTarget(Character* target)
  this target = target
 
