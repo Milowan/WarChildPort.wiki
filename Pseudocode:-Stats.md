@@ -1,58 +1,100 @@
 #stats class data
 
-#CharacterStats
+# CharacterStats
 
  float maxHealth
  float currentHP
  float movSpeed
  float armour
 
- ##GetMovSpeed()
+ ## GetMovSpeed()
  return movSpeed
 
- ##GetMaxHealth()
+ ## GetMaxHealth()
  return maxHealth
 
- ##GetCurrentHP()
+ ## GetCurrentHP()
  return currentHP
 
- ##GetArmour()
+ ## GetArmour()
  return armour
 
- ##ReduceCurrentHP(float amount)
+ ## ReduceCurrentHP(float amount)
  reduce currentHP by amount and return
 
- ##SetCurrentHP(float amount)
+ ## SetCurrentHP(float amount)
  set current health to amount
 
-#DefensePointStats : public CharacterStats
+# DefensePointStats : public CharacterStats
 
- ##DefensePointStats()
+ ## DefensePointStats()
  set maxHP movSpeed and armour
 
-#PlayerStats : public CharacterStats
+# PlayerStats : public CharacterStats
 
- ##PlayerStats()
+ ## PlayerStats()
  set maxHP movSpeed and armour
 
-#EnemyStats : CharacterStats
+# EnemyStats : CharacterStats
 
  float effectiveRange
  
- ##GetRange()
+ ## GetRange()
  return effectiveRange
 
-#BasicRiflemanStats : public EnemyStats
+# BasicRiflemanStats : public EnemyStats
 
- ##BasicRiflemanStats()
+ ## BasicRiflemanStats()
  set maxHP, movSpeed, range and armour
 
-#AdvancedRiflemanStats : public EnemyStats
+# AdvancedRiflemanStats : public EnemyStats
 
- ##AdvancedRiflemanStats()
+ ## AdvancedRiflemanStats()
  set maxHP, movSpeed, range and armour
 
-#MachinePistolerStats : public EnemyStats
+# MachinePistolerStats : public EnemyStats
 
- ##MachinePistolerStats()
+ ## MachinePistolerStats()
  set maxHP, movSpeed, range and armour
+
+# WeaponStats
+
+ float atkSp
+ float dmg
+ float flightSp
+ int clipSize
+ float reloadSp
+ float accuracy
+
+ ## GetAttackSpeed()
+ return atkSp
+
+ ## GetDamage()
+ return dmg
+
+ ## GetSpeed()
+ return flightSp
+
+ ## GetClipSize()
+ return clipSize
+
+ ## GetReloadSpeed()
+ return reloadSp
+
+ ## GetAccuracy()
+ return accuracy
+
+# BasicRifleStats : public WeaponStats
+
+ ## BasicRifleStats()
+ initialize weapon attributes
+
+# AdvancedRifleStats : public WeaponStats
+
+ ## AdvancedRifleStats()
+ initialize weapon attributes
+
+# MachinePistolStats : public WeaponStats
+
+ ## MachinePistolStats()
+ initialize weapon attributes
