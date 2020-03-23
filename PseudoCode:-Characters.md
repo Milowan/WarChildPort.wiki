@@ -65,7 +65,15 @@ connect to the pause and unpause events
 # PlayerInventory
 
  static Weapon* equippedWeapon
+ static Coin coin
+ static Minerals minerals
+ static Plastics plastics
 
+ ##CollectResource(Resource resource)
+ add resource amount to resource with matching type and delete/disable resource object
+
+ ##ConsumeResource(Resource resource)
+ remove resource amount from resource with matching type and delete resource object
 
 
 # Enemy : public Character
