@@ -50,7 +50,7 @@ UE's version of LoadScene "targetLevel's function GetName".
 **GameObject** weapon
 
 ## _override void_ Activate
-Set the player's equipped weapon to weapon.
+Set the player's equipped weapon to weapon (Post Port: check to see if weapon is unlocked first).
 
 # Menu -> UUserWidget
 
