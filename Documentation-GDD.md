@@ -46,16 +46,7 @@ Shotgun Users – Close Range enemy. Higher damage, a lower rate of fire/ reload
 Pistol Users – Close Range enemy. Regular damage/rate of fire/reload/accuracy
 
 # Menu and General Game Usage:
-### Start Screen (Start of Application)
-### Navigation: - Mission Select Screen
-### Arsenal: - Weapon Select and customization Screen
-### Foundry: - Weapon Creation Screen
-### Credits: - Shows the Credits for the game.
-### Exit: - Exits the game.
-### Menu (When the game is paused):	
-### Resume: - Resumes the Game.
-### Back: - When in the credits or settings menu, will return to the pause menu.
-### Quit: - Returns to the Start Screen
+The menu flows can be seen below, note that the main menu is the primary hub of user interaction. From here they can choose to go to the Arsenal, the Foundry, or the Navigation menus. The Arsenal is simply for changing equipment so it only performs that function and returning to the main menu. The Foundry is for crafting new gear, and likely will include a space to check your resources/currencies. Finally the Navigation Menu, which allows the player to choose a mission type and embark on missions. In-game menu flows include completing, failing, and pausing a mission, all of which can lead back to the main menu.
 
 ![Menu_Flows](images/MenuFlowDiagram.png)
 
