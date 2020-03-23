@@ -13,3 +13,12 @@ returns type of resource
 
 ## SetType(ResourceType rType)
 set type to rType
+
+## AddAmount(int value)
+add value to amount
+
+## ReduceAmount(int value)
+make value negative and pass to AddAmount
+
+## GetAmount()
+returns the amount of the resource
