@@ -10,6 +10,7 @@
  * int currentClip
  * float cooldown
  * float cdTimer
+ * bool unlocked (Post Port)
 
  ## Weapon()
  initialize attributes
@@ -42,6 +43,12 @@
 
  ## InClip()
  return currentClip
+
+ ## Unlock() (Post Port)
+ unlock the weapon
+
+ ## IsUnlocked() (Post Port)
+ return unlocked
 
 # BasicRifle : public Weapon
 
