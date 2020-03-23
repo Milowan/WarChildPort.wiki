@@ -22,3 +22,23 @@ make value negative and pass to AddAmount
 
 ## GetAmount()
 returns the amount of the resource
+
+
+# Coin : public Resources
+
+## Coin()
+set maxDrop and minDrop
+
+
+
+# Metals : public Resources
+
+## Metals()
+set maxDrop and minDrop
+
+
+
+# Plastics : public Resources
+
+## Plastics()
+set maxDrop and minDrop
