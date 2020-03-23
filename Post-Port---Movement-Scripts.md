@@ -21,13 +21,17 @@
 **Player** player
 
 <span style="color:red;">
-Int maxJumps
+float minSpeed
 
-Int jumpCount
+float maxSpeed
 
-Bool sliding
+int maxJumps
 
-Bool sprinting
+int jumpCount
+
+bool sliding
+
+bool sprinting
 
 </span>
 
@@ -88,11 +92,11 @@ Set the playerCamera object's transform-rotation to (pitch, yaw, 0). allows the 
 
 On button-down SHIFT ("Sprint"),
 
-Set sprinting to true.
+Execute the Sprint function.
 
 On button-up SHIFT ("Sprint"),
 
-Set sprinting to false.
+Execute the StopSprint function.
 
 If the player presses SPACE ("Jump"),
 
@@ -102,7 +106,7 @@ Execute the Jump function.
 
 If the player presses CTRL ("Slide"),
 
-If sprinting is true,
+If sprinting is true or if jumping is true,
 
 Execute the Slide function.
 
@@ -171,5 +175,14 @@ Aim down the sights (however we plan to do that).
 ## _void_ UnAim
 
 Undo the ADS logic.
+
+## _void_ Sprint
+
+Set movSpeed to maxSpeed
+
+## _void_ StopSprint
+
+Set movSpeed to minSpeed
+
 
 </span>
