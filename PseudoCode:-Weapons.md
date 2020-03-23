@@ -2,14 +2,14 @@
 
 # Weapon : AActor
 
- WeaponStats* stats
- BulletPool* pool
- bool active
- bool reloading
- float reloadTimer
- int currentClip
- float cooldown
- float cdTimer
+ * WeaponStats* stats
+ * BulletPool* pool
+ * bool active
+ * bool reloading
+ * float reloadTimer
+ * int currentClip
+ * float cooldown
+ * float cdTimer
 
  ## Weapon()
  initialize attributes
