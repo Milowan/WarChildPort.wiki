@@ -57,7 +57,7 @@ Pistol Users – Close Range enemy. Regular damage/rate of fire/reload/accuracy
 ### Back: - When in the credits or settings menu, will return to the pause menu.
 ### Quit: - Returns to the Start Screen
 
-![](https://cdn.discordapp.com/attachments/502197760259260437/689879515924922368/ef38695324821f55efa5d5c85ec9a5e5.png)
+![Menu_Flows](images/MenuFlowDiagram.png)
 
 # Interface Usage:
 ## Movement Controls for Keyboard Use: 
