@@ -69,10 +69,10 @@ connect to the pause and unpause events
  static Minerals minerals
  static Plastics plastics
 
- ##CollectResource(Resource resource)
+ ## CollectResource(Resource resource)
  add resource amount to resource with matching type and delete/disable resource object
 
- ##ConsumeResource(Resource resource)
+ ## ConsumeResource(Resource resource)
  remove resource amount from resource with matching type and delete resource object
 
 
