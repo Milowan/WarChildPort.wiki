@@ -1,15 +1,15 @@
-#Resources : public AActor
+# Resources : public AActor
 
 int amount
 int maxDrop
 int minDrop
 ResourceType type
 
-##Resources()
+## Resources()
 set amount to random value between maxDrop and minDrop
 
-##GetType()
+## GetType()
 returns type of resource
 
-##SetType(ResourceType rType)
+## SetType(ResourceType rType)
 set type to rType
