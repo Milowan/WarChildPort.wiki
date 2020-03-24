@@ -51,4 +51,7 @@ set equippedWeapon to weapon
 ## GetPool()
 return pointer to the pool
 
+#CraftBPButton : public UIButton
 
+## Activated()
+unlock the weapon on the connected BP
