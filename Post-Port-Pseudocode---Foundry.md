@@ -28,3 +28,27 @@ set resource costs of weapon and set weapon to a MachinePistol
 
 ## AdvancedRifleBlueprint()
 set resource costs of weapon and set weapon to an AdvancedRifle
+
+# WeaponManager
+
+ * ObjectPool<Weapon> pool
+ * Weapon* equippedWeapon
+ * static Weapon* instance
+
+## GetInstance()
+if it exists return the instance
+else set instance to a new instance and return it
+
+## Release()
+delete instance and set it to NULL
+
+## GetEquippedWeapon()
+return equippedWeapon
+
+## SetEquippedWeapon(Weapon* weapon)
+set equippedWeapon to weapon
+
+## GetPool()
+return pointer to the pool
+
+
