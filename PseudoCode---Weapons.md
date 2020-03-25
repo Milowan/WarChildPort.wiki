@@ -1,6 +1,6 @@
 # PseudoCode for all Weapons Scripts
 
-# Weapon : AActor
+# Weapon : public UActorComponent
 
  * WeaponStats* stats
  * BulletPool* pool
