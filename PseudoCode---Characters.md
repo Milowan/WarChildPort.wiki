@@ -15,9 +15,6 @@ connect to the pause and unpause events
  ## UnPause()
  start updating unit if active
 
- ## UpdateWeapon()
- keep the weapon pointing forward relative to the character
-
  ## GetStats()
  get a reference to the character stats
 
