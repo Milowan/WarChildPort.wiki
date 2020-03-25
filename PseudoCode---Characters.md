@@ -1,6 +1,6 @@
 # PseudoCode for all Character Scripts
 
-# Character : public AActor
+# BaseCharacter : public ACharacter
 
  CharacterStats* stats
  Weapon* equippedWeapon
